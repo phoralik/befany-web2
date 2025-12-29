@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Aktuality | Befany</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #2C5F8D 0%, #4A8BC2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-md);
+        }
+
+        .admin-container {
+            background: white;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            max-width: 600px;
+            width: 100%;
+            padding: var(--spacing-xl);
+        }
+
+        .admin-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .admin-header h1 {
+            color: var(--primary-blue);
+            font-size: 1.75rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .admin-header p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        .preview-box {
+            border: 2px solid var(--border-light);
+            border-radius: var(--radius-md);
+            padding: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .preview-box.type-info {
+            background: linear-gradient(135deg, #4A8BC2 0%, #2C5F8D 100%);
+            color: white;
+            border-color: var(--primary-blue);
+        }
+
+        .preview-box.type-alert {
+            background: linear-gradient(135deg, #F56565 0%, #E53E3E 100%);
+            color: white;
+            border-color: var(--alert-red);
+        }
+
+        .preview-box.type-warning {
+            background: linear-gradient(135deg, #ED8936 0%, #DD6B20 100%);
+            color: white;
+            border-color: var(--alert-orange);
+        }
+
+        .preview-box.type-success {
+            background: linear-gradient(135deg, #48BB78 0%, #38A169 100%);
+            color: white;
+            border-color: var(--alert-green);
+        }
+
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .quick-btn {
+            padding: var(--spacing-sm);
+            font-size: 0.9rem;
+            border-radius: var(--radius-sm);
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: var(--spacing-xs);
+        }
+
+        .status-active { background: var(--alert-green); }
+        .status-inactive { background: var(--text-gray); }
+
+        .logout-btn {
+            width: 100%;
+            margin-top: var(--spacing-md);
+            background: var(--text-gray);
+        }
+
+        .logout-btn:hover {
+            background: var(--text-dark);
+        }
+
+        .hidden { display: none; }
+
+        @media (max-width: 480px) {
+            .admin-container {
+                padding: var(--spacing-md);
+            }
+
+            .admin-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .quick-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LOGIN SCREEN -->
+    <div id="loginScreen" class="admin-container">
+        <div class="admin-header">
+            <h1>🔒 Admin - Aktuality</h1>
+            <p>Zubní ordinace Befany</p>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="password" class="form-label">Heslo</label>
+                <input type="password" id="password" class="form-input" placeholder="Zadejte heslo" required autofocus>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Přihlásit se
+            </button>
+
+            <p style="margin-top: var(--spacing-md); font-size: 0.85rem; color: var(--text-gray); text-align: center;">
+                ℹ️ Pokud jste zapomněli heslo, kontaktujte webmastera.
+            </p>
+        </form>
+    </div>
+
+    <!-- ADMIN PANEL -->
+    <div id="adminPanel" class="admin-container hidden">
+        <div class="admin-header">
+            <h1>⚙️ Správa aktualit</h1>
+            <p>Rychlá úprava info baru na webu</p>
+        </div>
+
+        <!-- PREVIEW -->
+        <div style="margin-bottom: var(--spacing-md);">
+            <label style="font-weight: 600; margin-bottom: var(--spacing-xs); display: block;">
+                <span class="status-indicator" id="statusIndicator"></span>
+                Náhled (jak to vidí návštěvníci):
+            </label>
+            <div id="preview" class="preview-box">
+                Aktualita se zde zobrazí...
+            </div>
+        </div>
+
+        <!-- QUICK ACTIONS -->
+        <div class="quick-actions">
+            <button type="button" class="btn quick-btn btn-secondary" onclick="setQuickMessage('Dnes nejde proud, neordinujeme.', 'alert')">
+                🚨 Výpadek proudu
+            </button>
+            <button type="button" class="btn quick-btn btn-secondary" onclick="setQuickMessage('Ordinace je na dovolené od DD.MM. do DD.MM.', 'warning')">
+                ⚠️ Dovolená
+            </button>
+            <button type="button" class="btn quick-btn btn-secondary" onclick="setQuickMessage('Dnes ordinujeme normálně.', 'info')">
+                ℹ️ Normální provoz
+            </button>
+            <button type="button" class="btn quick-btn btn-secondary" onclick="setQuickMessage('', 'info', false)">
+                ❌ Vypnout
+            </button>
+        </div>
+
+        <!-- FORM -->
+        <form id="adminForm">
+            <div class="form-group">
+                <label for="active" class="form-label">Stav</label>
+                <select id="active" class="form-select" onchange="updatePreview()">
+                    <option value="true">✅ Aktivní (zobrazeno na webu)</option>
+                    <option value="false">❌ Neaktivní (skryto)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="type" class="form-label">Typ upozornění</label>
+                <select id="type" class="form-select" onchange="updatePreview()">
+                    <option value="info">ℹ️ Info (modrá)</option>
+                    <option value="alert">🚨 Alert (červená)</option>
+                    <option value="warning">⚠️ Varování (oranžová)</option>
+                    <option value="success">✅ Úspěch (zelená)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message" class="form-label">Zpráva</label>
+                <textarea id="message" class="form-textarea" rows="3" placeholder="Např: Dnes nejde proud, neordinujeme." oninput="updatePreview()" required></textarea>
+                <small style="color: var(--text-gray); font-size: 0.85rem;">
+                    Stručně a jasně - zobrazí se nahoře na všech stránkách.
+                </small>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                💾 Uložit změny
+            </button>
+
+            <p style="margin-top: var(--spacing-sm); font-size: 0.85rem; color: var(--text-gray); text-align: center;">
+                ℹ️ Změny se projeví okamžitě na webu.
+            </p>
+        </form>
+
+        <button type="button" class="btn logout-btn" onclick="logout()">
+            🚪 Odhlásit se
+        </button>
+
+        <div style="margin-top: var(--spacing-lg); padding-top: var(--spacing-lg); border-top: 1px solid var(--border-light); text-align: center;">
+            <p style="font-size: 0.85rem; color: var(--text-gray); margin-bottom: var(--spacing-xs);">
+                <strong>Poslední aktualizace:</strong> <span id="lastUpdated">-</span>
+            </p>
+            <p style="font-size: 0.85rem; color: var(--text-gray); margin-bottom: 0;">
+                <strong>Aktualizoval:</strong> <span id="updatedBy">-</span>
+            </p>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tým zubní ordinace Befany - MUDr. František Berčík, MDDr. Magda, zkušené sestřičky. Mikroskop, moderní vybavení.">
+    <title>O nás - Tým ordinace Befany</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LIVE INFO BAR -->
+    <div id="infoBar" class="info-bar">
+        <div class="info-bar__content">
+            <span class="info-bar__icon">ℹ️</span>
+            <span id="infoBarText">Načítání aktualit...</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">BEFANY</div>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="protetika.html">Protézy</a></li>
+                <li><a href="prvni-pomoc.html">První pomoc</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero__content">
+            <h1>Náš tým</h1>
+            <p class="hero__subtitle">
+                Lidé, kteří dělají Befany místem, kam se budete chtít vracet
+            </p>
+        </div>
+    </section>
+
+    <!-- TÝM - LÉKAŘI -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Naši lékaři</h2>
+                <p class="section-subtitle">Specializované vzdělání, roky praxe, lidský přístup</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- MUDr. František Berčík -->
+                <div class="team-member">
+                    <div class="team-member__photo">
+                        <img src="images/team/frantisek-bercik.jpg" alt="MUDr. František Berčík"
+                             onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22180%22%3E%3Crect fill=%22%234A8BC2%22 width=%22180%22 height=%22180%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22white%22%3EFB%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <h3>MUDr. František Berčík</h3>
+                    <p class="team-member__role">Zakladatel ordinace | Specialista na protetiku</p>
+                    <p>
+                        Absolvent LF v Plzni. Postgraduální vzdělání v oblasti snímacích náhrad
+                        (protetiky) včetně zahraničních stáží. <strong>Specializace na celkové náhrady</strong> -
+                        funkční protézy, které drží bez lepidla díky principu podtlaku.
+                    </p>
+                    <p style="margin-top: var(--spacing-md); font-style: italic; color: var(--text-gray);">
+                        "Mým cílem není vyrobit protézu rychle. Mým cílem je vyrobit protézu,
+                        která bude fungovat a s kterou budete spokojeni."
+                    </p>
+                </div>
+
+                <!-- MDDr. Magda -->
+                <div class="team-member">
+                    <div class="team-member__photo">
+                        <img src="images/team/magda.jpg" alt="MDDr. Magda"
+                             onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22180%22%3E%3Crect fill=%22%2300A896%22 width=%22180%22 height=%22180%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22white%22%3EMD%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <h3>MDDr. Magda</h3>
+                    <p class="team-member__role">Specialistka na endodoncii</p>
+                    <p>
+                        <strong>Endodoncie s mikroskopem</strong> - ošetření kořenových kanálků
+                        s maximální přesností. Rekonstrukce zubů, estetická stomatologie.
+                        Díky mikroskopu vidí detaily, které standardní lupy neodhalí.
+                    </p>
+                    <p style="margin-top: var(--spacing-md); font-style: italic; color: var(--text-gray);">
+                        "Mikroskop nám umožňuje zachránit zuby, které by jinak byly odsouzené k extrakci."
+                    </p>
+                </div>
+
+                <!-- Nová paní doktorka -->
+                <div class="team-member">
+                    <div class="team-member__photo">
+                        <img src="images/team/nova-doktorka.jpg" alt="Nová paní doktorka"
+                             onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22180%22%3E%3Crect fill=%22%232C5F8D%22 width=%22180%22 height=%22180%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22white%22%3EMD%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <h3>Nová paní doktorka</h3>
+                    <p class="team-member__role">Všeobecná stomatologie</p>
+                    <p>
+                        Posílení týmu v roce 2026. Zaměření na preventivní péči, konzervační
+                        stomatologii a péči o děti. Přináší mladý pohled a nejnovější poznatky
+                        ze studia.
+                    </p>
+                    <p style="margin-top: var(--spacing-md); font-style: italic; color: var(--text-gray);">
+                        "Bio a specializace budou doplněny"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SESTŘIČKY & RECEPČNÍ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Náš tým zázemí</h2>
+                <p class="section-subtitle">Sestřičky a recepční, bez kterých by to nešlo</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.125rem; margin-bottom: var(--spacing-lg);">
+                    Naše sestřičky a recepční jsou často první lidé, se kterými se setkáte.
+                    Jsou to profesionálky s lidským přístupem, které vědí, že strach ze zubaře
+                    je normální - a umí vás uklidnit.
+                </p>
+                <p style="color: var(--text-gray);">
+                    Pokud máte otázku nebo potřebujete poradit, neváhejte se obrátit na recepci.
+                    Preferujeme email (ordinace@befany.cz), abychom vám mohli odpovědět v klidu
+                    a s rozmyslem.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VYBAVENÍ -->
+    <section class="section bg-white" id="vybaveni">
+        <div class="container">
+            <div class="section-title">
+                <h2>Vybavení ordinace</h2>
+                <p class="section-subtitle">Technologie pro péči na špičkové úrovni</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card__icon">🔬</div>
+                    <h4>Dentální mikroskop</h4>
+                    <p>
+                        Umožňuje zvětšení až 20x a přesné ošetření kořenových kanálků.
+                        Vidíme detaily, které standardní lupy neodhalí.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card__icon">🦷</div>
+                    <h4>Vlastní zubní laborant</h4>
+                    <p>
+                        Máme vlastního zubního laboranta přímo v ordinaci. Znamená to rychlejší
+                        komunikaci a lepší výsledky při výrobě náhrad.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card__icon">💻</div>
+                    <h4>Digitální technologie</h4>
+                    <p>
+                        Digitální RTG, moderní skenery, pokročilé materiály. Investujeme
+                        do technologií, které dělají ošetření přesnější a pohodlnější.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card__icon">🧪</div>
+                    <h4>Prémiové materiály</h4>
+                    <p>
+                        Používáme prověřené materiály od renomovaných výrobců. Nešetříme
+                        na kvalitě, protože kvalita je naše priorita.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILOSOFIE -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Naše filosofie</h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="card">
+                    <h3 style="text-align: center; margin-bottom: var(--spacing-lg);">
+                        Od "běžné zubařiny" k vysoce specializované péči
+                    </h3>
+
+                    <p style="font-size: 1.125rem;">
+                        V posledních letech jsme se vědomě posunuli od univerzální zubní ordinace
+                        k <strong>vysoce specializované péči</strong>. Proč?
+                    </p>
+
+                    <ul style="margin: var(--spacing-md) 0; padding-left: var(--spacing-xl); color: var(--text-gray);">
+                        <li style="margin-bottom: var(--spacing-sm);">
+                            <strong>Kvalita nad kvantitou:</strong> Raději méně pacientů, ale s perfektními výsledky.
+                        </li>
+                        <li style="margin-bottom: var(--spacing-sm);">
+                            <strong>Specializ ace funguje:</strong> Celkové náhrady a endodoncie vyžadují roky zkušeností a vzdělání.
+                        </li>
+                        <li style="margin-bottom: var(--spacing-sm);">
+                            <strong>Dlouhodobá řešení:</strong> Nesázíme na "rychlé plomby". Hledáme dlouhodobá, funkční řešení.
+                        </li>
+                        <li style="margin-bottom: var(--spacing-sm);">
+                            <strong>Lidský přístup:</strong> Máme čas se věnovat pacientům. Nejsme továrna.
+                        </li>
+                    </ul>
+
+                    <p style="font-style: italic; text-align: center; margin-top: var(--spacing-lg); color: var(--text-gray);">
+                        Pokud to pro vás dává smysl, budeme rádi vaše partnery v péči o vaše zuby.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background: linear-gradient(135deg, #2C5F8D 0%, #4A8BC2 100%); color: white;">
+        <div class="container text-center">
+            <h2 style="color: white;">Chcete se seznámit?</h2>
+            <p style="color: white; opacity: 0.95; font-size: 1.125rem; margin-bottom: var(--spacing-xl);">
+                Napište nám nebo zavolejte. Rádi vám zodpovíme otázky.
+            </p>
+            <a href="kontakt.html" class="btn btn-primary">Kontaktovat ordinaci</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Zubní ordinace Befany</strong></p>
+            <p>Komenského 10, 763 21 Slavičín (4. patro)</p>
+            <p>
+                Tel: <a href="tel:+420573346220">+420 573 346 220</a> |
+                Email: <a href="mailto:ordinace@befany.cz">ordinace@befany.cz</a>
+            </p>
+            <p style="margin-top: var(--spacing-md); opacity: 0.7; font-size: 0.875rem;">
+                © 2026 Befany - Zubní ordinace | Všechna práva vyhrazena
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

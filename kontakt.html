@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt - Zubní ordinace Befany Slavičín. Telefon, email, ordinační hodiny, adresa Komenského 10.">
+    <title>Kontakt - Zubní ordinace Befany Slavičín</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LIVE INFO BAR -->
+    <div id="infoBar" class="info-bar">
+        <div class="info-bar__content">
+            <span class="info-bar__icon">ℹ️</span>
+            <span id="infoBarText">Načítání aktualit...</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">BEFANY</div>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="protetika.html">Protézy</a></li>
+                <li><a href="prvni-pomoc.html">První pomoc</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero__content">
+            <h1>Kontakt</h1>
+            <p class="hero__subtitle">
+                Rádi zodpovíme vaše otázky
+            </p>
+        </div>
+    </section>
+
+    <!-- KONTAKTNÍ INFORMACE -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Adresa -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4><span class="contact-icon">📍</span> Adresa</h4>
+                        <p>
+                            <strong>Zubní ordinace Befany</strong><br>
+                            Komenského 10<br>
+                            763 21 Slavičín<br>
+                            <em>4. patro</em>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4><span class="contact-icon">🚗</span> Parkování</h4>
+                        <p>
+                            Parkování v ulici Komenského nebo na přilehlých ulicích.
+                            Budova je v centru Slavičína.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Telefon & Email -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4><span class="contact-icon">📞</span> Telefon</h4>
+                        <p>
+                            <a href="tel:+420573346220" style="font-size: 1.25rem; font-weight: 600;">
+                                +420 573 346 220
+                            </a>
+                        </p>
+                        <p style="font-size: 0.9rem; color: var(--text-gray); margin-top: var(--spacing-xs);">
+                            Recepce je obsazená během ordinačních hodin (viz níže).
+                            Pokud se nedovoláte, napište prosím email.
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4><span class="contact-icon">📧</span> Email (preferovaný kanál)</h4>
+                        <p>
+                            <a href="mailto:ordinace@befany.cz" style="font-size: 1.25rem; font-weight: 600;">
+                                ordinace@befany.cz
+                            </a>
+                        </p>
+                        <p style="font-size: 0.9rem; color: var(--text-gray); margin-top: var(--spacing-xs);">
+                            Email je nejlepší způsob, jak nás kontaktovat. Odpovíme do 24 hodin (pracovní dny).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- IČO & Pojišťovny -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4><span class="contact-icon">🏥</span> IČO & Registrace</h4>
+                        <p>
+                            <strong>IČO:</strong> Bude doplněno<br>
+                            <strong>Registrace:</strong> Zdravotnické zařízení
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4><span class="contact-icon">💳</span> Pojišťovny</h4>
+                        <p>
+                            Máme smlouvy se všemi zdravotními pojišťovnami.
+                            Přijímáme také samoplátce.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDINAČNÍ HODINY -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ordinační hodiny</h2>
+                <p class="section-subtitle">Rozdělení pro recepci a ordinaci</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <!-- Upozornění -->
+                <div class="card" style="background: linear-gradient(135deg, #4A8BC2 0%, #2C5F8D 100%); color: white; margin-bottom: var(--spacing-lg);">
+                    <p style="color: white; margin-bottom: 0; text-align: center; font-weight: 500;">
+                        ℹ️ Recepce je obsazená i v časech, kdy se neordinuje. V ordinačních hodinách
+                        může být linka obsazená - preferujeme email.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <!-- Pondělí -->
+                    <div class="card">
+                        <h4>Pondělí</h4>
+                        <p><strong>Recepce:</strong> 7:00 - 15:00</p>
+                        <p><strong>Ordinace:</strong> 7:00 - 15:00</p>
+                    </div>
+
+                    <!-- Úterý -->
+                    <div class="card" style="border: 2px solid var(--primary-blue);">
+                        <h4>Úterý 🔵</h4>
+                        <p><strong>Recepce:</strong> 7:00 - 18:30</p>
+                        <p><strong>Ordinace:</strong> 7:00 - 18:30</p>
+                        <p style="font-size: 0.9rem; color: var(--text-gray); margin-top: var(--spacing-xs);">
+                            Dlouhý den
+                        </p>
+                    </div>
+
+                    <!-- Středa -->
+                    <div class="card">
+                        <h4>Středa</h4>
+                        <p><strong>Recepce:</strong> 7:00 - 15:00</p>
+                        <p><strong>Ordinace:</strong> 7:00 - 15:00</p>
+                    </div>
+
+                    <!-- Čtvrtek -->
+                    <div class="card" style="border: 2px solid var(--primary-blue);">
+                        <h4>Čtvrtek 🔵</h4>
+                        <p><strong>Recepce:</strong> 7:00 - 18:30</p>
+                        <p><strong>Ordinace:</strong> 7:00 - 18:30</p>
+                        <p style="font-size: 0.9rem; color: var(--text-gray); margin-top: var(--spacing-xs);">
+                            Dlouhý den
+                        </p>
+                    </div>
+
+                    <!-- Pátek -->
+                    <div class="card">
+                        <h4>Pátek</h4>
+                        <p style="color: var(--text-gray); font-style: italic;">
+                            Pouze po domluvě
+                        </p>
+                    </div>
+
+                    <!-- Víkend -->
+                    <div class="card">
+                        <h4>Sobota & Neděle</h4>
+                        <p style="color: var(--text-gray); font-style: italic;">
+                            Zavřeno
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-top: var(--spacing-lg); text-align: center;">
+                    <p style="margin-bottom: 0;">
+                        ⚠️ <strong>Aktuální změny ordinačních hodin</strong> (dovolená, výpadek proudu)
+                        najdete v <strong>modrém pruhu nahoře</strong> na každé stránce.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Jak se k nám dostanete</h2>
+            </div>
+
+            <div style="max-width: 900px; margin: 0 auto;">
+                <!-- Google Maps iframe -->
+                <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md);">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2618.5!2d17.877!3d49.088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDnCsDA1JzE2LjgiTiAxN8KwNTInMzcuMiJF!5e0!3m2!1scs!2scz!4v1234567890"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="card" style="margin-top: var(--spacing-lg);">
+                    <h4>📍 Navigace</h4>
+                    <p>
+                        <strong>Adresa pro GPS:</strong> Komenského 10, 763 21 Slavičín
+                    </p>
+                    <p style="margin-top: var(--spacing-sm);">
+                        Ordinace se nachází <strong>na 4. patře</strong> budovy v ulici Komenského,
+                        v centru Slavičína.
+                    </p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Komenského+10+Slavičín"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn btn-secondary" style="margin-top: var(--spacing-md);">
+                        🗺️ Otevřít v Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKTNÍ FORMULÁŘ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Napište nám</h2>
+                <p class="section-subtitle">Odpovíme do 24 hodin (pracovní dny)</p>
+            </div>
+
+            <div style="max-width: 700px; margin: 0 auto;">
+                <form id="contactForm" class="card">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Jméno a příjmení *</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email *</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Telefon</label>
+                        <input type="tel" id="phone" name="phone" class="form-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Předmět *</label>
+                        <select id="subject" name="subject" class="form-select" required>
+                            <option value="">Vyberte předmět</option>
+                            <option value="Konzultace - celková náhrada">Konzultace - celková náhrada (protéza)</option>
+                            <option value="Konzultace - jiný zákrok">Konzultace - jiný zákrok</option>
+                            <option value="Stávající pacient - dotaz">Stávající pacient - dotaz</option>
+                            <option value="Změna termínu">Změna termínu</option>
+                            <option value="Urgentní problém">Urgentní problém (bolest, otok)</option>
+                            <option value="Jiné">Jiné</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Zpráva *</label>
+                        <textarea id="message" name="message" class="form-textarea" required
+                                  placeholder="Popište prosím váš dotaz nebo problém..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        Odeslat zprávu
+                    </button>
+
+                    <p style="margin-top: var(--spacing-md); font-size: 0.9rem; color: var(--text-gray); text-align: center;">
+                        Odesláním souhlasíte se zpracováním osobních údajů za účelem zodpovězení dotazu.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background: linear-gradient(135deg, #2C5F8D 0%, #4A8BC2 100%); color: white;">
+        <div class="container text-center">
+            <h2 style="color: white;">Preferujeme email</h2>
+            <p style="color: white; opacity: 0.95; font-size: 1.125rem; margin-bottom: var(--spacing-xl);">
+                Telefonní linka bývá obsazená. Email je nejrychlejší způsob, jak nás kontaktovat.
+            </p>
+            <a href="mailto:ordinace@befany.cz" class="btn btn-primary">
+                📧 ordinace@befany.cz
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Zubní ordinace Befany</strong></p>
+            <p>Komenského 10, 763 21 Slavičín (4. patro)</p>
+            <p>
+                Tel: <a href="tel:+420573346220">+420 573 346 220</a> |
+                Email: <a href="mailto:ordinace@befany.cz">ordinace@befany.cz</a>
+            </p>
+            <p style="margin-top: var(--spacing-md); opacity: 0.7; font-size: 0.875rem;">
+                © 2026 Befany - Zubní ordinace | Všechna práva vyhrazena
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

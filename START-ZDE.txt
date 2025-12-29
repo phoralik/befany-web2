@@ -1,0 +1,169 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   🦷  WEB PRO ZUBNÍ ORDINACI BEFANY - SLAVIČÍN              ║
+║                                                              ║
+║   Moderní, responzivní web s admin panelem                  ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+📖 NEJDŘÍV SI PŘEČTI:
+
+1. README.md
+   → Kompletní dokumentace projektu
+
+2. DALSI-KROKY.md
+   → Konkrétní kroky, co dělat jako PRVNÍ (prioritizované!)
+
+3. RYCHLA-PRIRUCKA.md
+   → Jak upravit text, fotky, barvy (bez programování)
+
+
+🚀 RYCHLÝ START (5 MINUT):
+
+1. Otevři soubor: index.html
+   (dvakrát klikni → otevře se v prohlížeči)
+
+2. Proklikej web:
+   - Domů (Homepage)
+   - O nás (Tým)
+   - Protézy (Landing page)
+   - První pomoc (Triage)
+   - Kontakt
+
+3. Otevři na mobilu:
+   - Pošli si link nebo naskenuj QR (po nahrání na server)
+   - Web je plně responzivní!
+
+
+✅ CO JE UŽ HOTOVÉ:
+
+✅ 5 stránek (HTML)
+✅ Moderní design (CSS)
+✅ Responzivní layout (mobil, tablet, desktop)
+✅ JavaScript funkčnost (menu, FAQ, formuláře)
+✅ Admin panel pro aktuality (potřebuje backend - viz níže)
+✅ SEO optimalizace (meta tagy, sitemap, robots.txt)
+✅ Kompletní dokumentace (3 příručky)
+
+
+⚠️  CO JEŠTĚ CHYBÍ (MUSÍŠ DOPLNIT):
+
+1. FOTKY TÝMU
+   → Ulož do: images/team/
+   → Formát: JPG, 500x500 px
+   → Jména souborů:
+      - frantisek-bercik.jpg
+      - magda.jpg
+      - nova-doktorka.jpg
+
+2. LOGO (volitelné)
+   → Ulož do: images/logo.svg (nebo .png)
+
+3. HOSTING
+   → Nahrát web na server (Netlify ZDARMA nebo Wedos/Webglobe)
+
+4. BACKEND PRO ADMIN PANEL
+   → Zatím admin panel NEUMÍ ukládat změny automaticky
+   → Řešení: PHP backend NEBO Netlify CMS (doporučeno)
+   → Instrukce v DALSI-KROKY.md
+
+
+📁 STRUKTURA PROJEKTU:
+
+befany-web/
+├── 📄 START-ZDE.txt         ← Čteš teď tohle
+├── 📖 README.md             ← Kompletní dokumentace
+├── 📋 DALSI-KROKY.md        ← Co dělat jako PRVNÍ
+├── ⚡ RYCHLA-PRIRUCKA.md    ← Jak upravit web bez programování
+│
+├── 🏠 index.html            ← Homepage (Rozcestník)
+├── 👥 o-nas.html            ← O nás (Tým, vybavení)
+├── 🦷 protetika.html        ← Protézy (Landing page)
+├── 🚑 prvni-pomoc.html      ← První pomoc (Triage)
+├── 📞 kontakt.html          ← Kontakt, hodiny, mapa
+│
+├── css/
+│   └── style.css            ← Všechny styly
+│
+├── js/
+│   └── main.js              ← JavaScript funkčnost
+│
+├── admin/
+│   ├── index.html           ← Admin panel (GUI)
+│   └── admin.js             ← Admin logika
+│
+├── data/
+│   └── aktuality.json       ← Data pro info bar
+│
+├── images/                  ← Sem dej fotky!
+│   └── team/                ← Fotky týmu
+│
+├── 🗺️  sitemap.xml          ← Pro Google (SEO)
+├── 🤖 robots.txt            ← Pro vyhledávače
+└── .gitignore               ← Pro Git (verzování)
+
+
+🎯 TVÉ DALŠÍ KROKY (TEĎ HNED):
+
+KROK 1: Přečti si DALSI-KROKY.md
+        → Tam je všechno pěkně seřazené po prioritách
+
+KROK 2: Připrav fotky týmu
+        → Ofoť se nebo najdi stávající fotky
+        → Optimalizuj přes https://tinypng.com
+        → Ulož do images/team/
+
+KROK 3: Zkontroluj kontakty
+        → Otevři každý HTML soubor
+        → Najdi <footer> sekci (na konci)
+        → Zkontroluj telefon a email
+        → Doplň IČO v kontakt.html
+
+KROK 4: Vyber hosting
+        → DOPORUČUJI: Netlify (ZDARMA, snadné, moderní)
+        → Alternativa: Wedos, Webglobe (české hostingy)
+
+KROK 5: Nahraj web
+        → Přes FTP nebo Netlify drag & drop
+        → Otestuj, že vše funguje
+
+
+🆘 POTŘEBUJEŠ POMOC?
+
+1. Přečti FAQ v README.md
+2. Přečti RYCHLA-PRIRUCKA.md
+3. Googluj chybovou hlášku
+4. Najmi programátora (viz DALSI-KROKY.md → kontakty)
+
+
+🎉 GRATULACE!
+
+Máš profesionální web připravený k nasazení.
+Zbývá ho jen nahrát na hosting a doplnit fotky.
+
+Hodně štěstí s novým webem!
+
+
+═══════════════════════════════════════════════════════════════
+
+Poznámka:
+Tento web je vytvořen s důrazem na:
+- ✅ Modernost a čistý design
+- ✅ Snadnou správu (admin panel)
+- ✅ Rychlost a SEO
+- ✅ Mobilní zařízení (responzivita)
+- ✅ Filtraci pacientů (textace)
+- ✅ Edukaci (První pomoc, FAQ)
+
+Pokud budeš potřebovat rozšířit funkčnost:
+- Online objednávání
+- Chat / Messenger
+- Blog
+- Galerie "Před/Po"
+- Integrace s CRM
+
+... najmi programátora nebo použij hotové služby
+(viz DALSI-KROKY.md → PRIORITA 4).
+
+═══════════════════════════════════════════════════════════════

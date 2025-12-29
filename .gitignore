@@ -1,0 +1,48 @@
+# Befany Web - Git Ignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Environment variables (pokud budete používat)
+.env
+.env.local
+
+# Node modules (pokud budete používat build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs (pokud budete používat build process)
+dist/
+build/
+
+# Sensitive data
+admin/config.php
+admin/config.json
+data/*.json.backup

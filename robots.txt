@@ -1,0 +1,13 @@
+# robots.txt pro befany.cz
+
+User-agent: *
+Allow: /
+
+# Zakázat indexování admin sekce
+Disallow: /admin/
+
+# Zakázat indexování dat
+Disallow: /data/
+
+# Sitemap
+Sitemap: https://befany.cz/sitemap.xml

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="První pomoc a urgentní situace - co dělat, když vás bolí zub. Zubní ordinace Befany Slavičín.">
+    <title>První pomoc - Co dělat, když vás bolí zub | Befany</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LIVE INFO BAR -->
+    <div id="infoBar" class="info-bar">
+        <div class="info-bar__content">
+            <span class="info-bar__icon">ℹ️</span>
+            <span id="infoBarText">Načítání aktualit...</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">BEFANY</div>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="protetika.html">Protézy</a></li>
+                <li><a href="prvni-pomoc.html">První pomoc</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero__content">
+            <h1>První pomoc a urgentní situace</h1>
+            <p class="hero__subtitle">
+                Co dělat, když vás bolí zub nebo máte akutní problém
+            </p>
+        </div>
+    </section>
+
+    <!-- TRIAGE - CO VÁS TRÁPÍ? -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Co vás trápí?</h2>
+                <p class="section-subtitle">Podle příznaků vás nasměrujeme, co dělat</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- URGENTNÍ - VOLEJTE HNED -->
+                <div class="card" style="border: 3px solid var(--alert-red);">
+                    <div class="card__icon" style="color: var(--alert-red);">🚨</div>
+                    <h3 style="color: var(--alert-red);">VOLEJTE HNED</h3>
+                    <p style="font-weight: 600; margin-bottom: var(--spacing-md);">
+                        Pokud máte tyto příznaky, jedná se o akutní stav:
+                    </p>
+                    <ul style="padding-left: var(--spacing-lg); margin-bottom: var(--spacing-md);">
+                        <li><strong>Otok obličeje</strong> (especially pokud se rozšiřuje)</li>
+                        <li><strong>Horečka</strong> (teplota nad 38°C)</li>
+                        <li><strong>Silná bolest</strong>, která nejde utlumit léky</li>
+                        <li><strong>Vybavený zub</strong> (vypadl celý včetně kořene)</li>
+                        <li><strong>Krvácení</strong>, které nejde zastavit</li>
+                    </ul>
+                    <a href="tel:+420573346220" class="btn btn-primary" style="background: var(--alert-red);">
+                        📞 Zavolat: +420 573 346 220
+                    </a>
+                    <p style="margin-top: var(--spacing-md); font-size: 0.9rem; color: var(--text-gray);">
+                        Pokud je mimo ordinační hodiny, volejte <strong>zubní pohotovost Zlín</strong>
+                        (viz níže).
+                    </p>
+                </div>
+
+                <!-- DŮLEŽITÉ - NAPIŠTE EMAIL -->
+                <div class="card" style="border: 3px solid var(--alert-orange);">
+                    <div class="card__icon" style="color: var(--alert-orange);">⚠️</div>
+                    <h3 style="color: var(--alert-orange);">NAPIŠTE EMAIL</h3>
+                    <p style="font-weight: 600; margin-bottom: var(--spacing-md);">
+                        Tyto problémy nejsou urgentní, ale je třeba řešit brzy:
+                    </p>
+                    <ul style="padding-left: var(--spacing-lg); margin-bottom: var(--spacing-md);">
+                        <li><strong>Bolest při kousání</strong> nebo žvýkání</li>
+                        <li><strong>Citlivost na teplo/chlad</strong></li>
+                        <li><strong>Vypadla plomba nebo korunka</strong></li>
+                        <li><strong>Ulomený zub</strong> (bez bolesti)</li>
+                        <li><strong>Krvácení dásní</strong></li>
+                        <li><strong>Problém s náhradou</strong> (tlačí, nestabilní)</li>
+                    </ul>
+                    <a href="mailto:ordinace@befany.cz?subject=Urgentní problém - první pomoc"
+                       class="btn btn-primary" style="background: var(--alert-orange);">
+                        📧 Napsat email
+                    </a>
+                    <p style="margin-top: var(--spacing-md); font-size: 0.9rem; color: var(--text-gray);">
+                        Ozveme se do 24 hodin (pracovní dny).
+                    </p>
+                </div>
+
+                <!-- PREVENTIVNÍ - OBJEDNEJTE SE -->
+                <div class="card" style="border: 3px solid var(--alert-green);">
+                    <div class="card__icon" style="color: var(--alert-green);">✅</div>
+                    <h3 style="color: var(--alert-green);">OBJEDNEJTE SE</h3>
+                    <p style="font-weight: 600; margin-bottom: var(--spacing-md);">
+                        Není nutné řešit urgentně, ale je dobré se objednat:
+                    </p>
+                    <ul style="padding-left: var(--spacing-lg); margin-bottom: var(--spacing-md);">
+                        <li><strong>Preventivní prohlídka</strong></li>
+                        <li><strong>Dentální hygiena</strong></li>
+                        <li><strong>Konzultace ohledně náhrady</strong></li>
+                        <li><strong>Estetické úpravy</strong></li>
+                        <li><strong>Jiný neurgentní problém</strong></li>
+                    </ul>
+                    <a href="kontakt.html" class="btn btn-primary" style="background: var(--alert-green);">
+                        📅 Kontakt & Objednání
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRAKTICKÉ RADY -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Praktické rady do doby návštěvy</h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-list">
+                    <div class="faq-item active">
+                        <button class="faq-question">
+                            Bolí mě zub - co mám dělat?
+                            <span class="faq-icon">▼</span>
+                        </button>
+                        <div class="faq-answer" style="display: block;">
+                            <ul style="padding-left: var(--spacing-lg);">
+                                <li><strong>Vezměte si běžný lék proti bolesti</strong> (ibuprofen, paracetamol).</li>
+                                <li><strong>Vyhněte se teplým nápojům a jídlu</strong> - může to bolest zhoršit.</li>
+                                <li><strong>Zkuste chladný obklad</strong> na tvář (ne přímo na zub).</li>
+                                <li><strong>Neaplikujte aspirin přímo na zub nebo dáseň</strong> - může způsobit popáleniny.</li>
+                                <li><strong>Kontaktujte nás</strong> - podle intenzity bolesti volejte nebo pište email.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Mám otok - co mám dělat?
+                            <span class="faq-icon">▼</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="color: var(--alert-red); font-weight: 600;">
+                                ⚠️ Otok je vážný příznak - VOLEJTE HNED!
+                            </p>
+                            <ul style="padding-left: var(--spacing-lg); margin-top: var(--spacing-sm);">
+                                <li>Otok může znamenat infekci, která se šíří.</li>
+                                <li>Vezměte si lék proti bolesti.</li>
+                                <li><strong>NEČEKEJTE</strong> - infekce se může rychle zhoršit.</li>
+                                <li>Pokud je mimo ordinační hodiny, jeďte na pohotovost do Zlína.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Vypadla mi plomba nebo korunka
+                            <span class="faq-icon">▼</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul style="padding-left: var(--spacing-lg);">
+                                <li><strong>Uschovejte korunku</strong> (pokud vypadla) - často ji můžeme znovu přilepit.</li>
+                                <li><strong>Vyhněte se žvýkání na postižené straně</strong>.</li>
+                                <li><strong>Napište nám email</strong> - domluvíme si termín na doplnění plomby nebo přilepení korunky.</li>
+                                <li>V lékárně můžete zakoupit dočasné výplně (např. Cavit) - ale je to pouze dočasné řešení.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Ulomil se mi zub
+                            <span class="faq-icon">▼</span>
+                        </button>
+                        <div class="faq-answer">
+                            <ul style="padding-left: var(--spacing-lg);">
+                                <li><strong>Pokud to bolí nebo krvácí</strong> - volejte.</li>
+                                <li><strong>Pokud to nebolí</strong> - napište email a domluvíme si termín.</li>
+                                <li><strong>Uschovejte ulomený kousek</strong> (pokud ho najdete).</li>
+                                <li>Vyhněte se žvýkání na postižené straně.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Vybavený zub (vypadl celý včetně kořene)
+                            <span class="faq-icon">▼</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p style="color: var(--alert-red); font-weight: 600;">
+                                ⚠️ Jedná se o URGENTNÍ situaci - VOLEJTE HNED!
+                            </p>
+                            <ul style="padding-left: var(--spacing-lg); margin-top: var(--spacing-sm);">
+                                <li><strong>Zvedněte zub za korunku</strong> (ne za kořen!) a opláchněte vlažnou vodou.</li>
+                                <li><strong>Pokuste se zub vrátit zpět do jamky</strong> (pokud je to možné).</li>
+                                <li><strong>Pokud nejde vrátit zpět</strong>, uložte zub do mléka nebo slin (ne do vody!).</li>
+                                <li><strong>VOLEJTE HNED</strong> - čas je kritický (ideálně do 30 minut).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ZUBNÍ POHOTOVOST -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Zubní pohotovost (mimo ordinační hodiny)</h2>
+            </div>
+
+            <div style="max-width: 700px; margin: 0 auto;">
+                <div class="card">
+                    <h3>🏥 Zubní pohotovost Zlín</h3>
+                    <p>
+                        Pokud máte akutní problém <strong>mimo naše ordinační hodiny</strong>
+                        (večer, víkend, svátky), můžete navštívit zubní pohotovost ve Zlíně.
+                    </p>
+
+                    <div style="margin-top: var(--spacing-md); padding: var(--spacing-md); background: var(--bg-light); border-radius: var(--radius-md);">
+                        <h4>📍 Kontakt na pohotovost Zlín:</h4>
+                        <p style="margin-top: var(--spacing-sm);">
+                            <strong>Krajská nemocnice T. Bati Zlín</strong><br>
+                            Stomatologická klinika<br>
+                            Havlíčkovo nábřeží 600, 762 75 Zlín
+                        </p>
+                        <p style="margin-top: var(--spacing-sm);">
+                            <strong>Telefon:</strong> <a href="tel:+420577552602">+420 577 552 602</a>
+                        </p>
+                        <p style="margin-top: var(--spacing-sm); font-size: 0.9rem; color: var(--text-gray);">
+                            Ordinační hodiny pohotovosti: Víkendy a svátky, nebo ověřte na webu nemocnice.
+                        </p>
+                    </div>
+
+                    <p style="margin-top: var(--spacing-md); font-style: italic; color: var(--text-gray);">
+                        Pohotovost je určená pro <strong>akutní stavy</strong> (silná bolest, otok, úraz).
+                        Pro běžné problémy se objednejte v naší ordinaci.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background: linear-gradient(135deg, #2C5F8D 0%, #4A8BC2 100%); color: white;">
+        <div class="container text-center">
+            <h2 style="color: white;">Máte otázku nebo problém?</h2>
+            <p style="color: white; opacity: 0.95; font-size: 1.125rem; margin-bottom: var(--spacing-xl);">
+                Neváhejte nás kontaktovat. Rádi poradíme.
+            </p>
+            <div class="cta-group">
+                <a href="tel:+420573346220" class="btn btn-primary">📞 Zavolat</a>
+                <a href="mailto:ordinace@befany.cz" class="btn btn-outline">📧 Napsat email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Zubní ordinace Befany</strong></p>
+            <p>Komenského 10, 763 21 Slavičín (4. patro)</p>
+            <p>
+                Tel: <a href="tel:+420573346220">+420 573 346 220</a> |
+                Email: <a href="mailto:ordinace@befany.cz">ordinace@befany.cz</a>
+            </p>
+            <p style="margin-top: var(--spacing-md); opacity: 0.7; font-size: 0.875rem;">
+                © 2026 Befany - Zubní ordinace | Všechna práva vyhrazena
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
